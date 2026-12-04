@@ -1,0 +1,6 @@
+main { max-width: 900px; margin: 2rem auto; font-family: sans-serif; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; }
+th, td { border-bottom: 1px solid #ddd; padding: .5rem; text-align: left; }
+.form { display: flex; gap: .5rem; margin-bottom: 2rem; }
+.form input { padding: .4rem; }
+.error { color: #b00020; }

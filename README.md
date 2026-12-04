@@ -334,6 +334,20 @@ curl http://localhost:5000/api/products
 curl http://localhost:5000/api/audit
 ```
 
+### Interface Web Angular
+
+Le projet Angular se trouve dans `web`. Après avoir démarré Docker, l'API et la gateway comme décrit plus haut, installer les dépendances et lancer le serveur de développement :
+
+```sh
+cd web
+npm ci
+npm start
+```
+
+Ouvrir ensuite [http://localhost:4200](http://localhost:4200). L'URL de l'API est définie dans `src/environnement/environnement.ts` et pointe vers `http://localhost:5122/api`; le navigateur passe donc par la gateway. La gateway autorise l'origine Angular `http://localhost:4200` via CORS.
+
+L'interface permet de consulter la liste des produits, d'en créer et d'en supprimer, puis de consulter les journaux d'audit. Les appels HTTP sont centralisés dans `src/app/api.service.ts`.
+
 ### Journalisation
 
 L'API utilise MongoDB pour conserver les journaux d'audit. Depuis le dossier `api`, installer le pilote utilisé par le projet :
