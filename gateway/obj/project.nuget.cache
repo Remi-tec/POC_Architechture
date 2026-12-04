@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8tAnSp98rH8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rémi\\Documents\\PERSO\\ECOLE\\SUP-Vinci\\Cours\\2026-2027\\PROJET\\ETUDE\\POC\\gateway\\Poc.Gateway.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rémi\\.nuget\\packages\\system.io.hashing\\8.0.0\\system.io.hashing.8.0.0.nupkg.sha512",
+    "C:\\Users\\Rémi\\.nuget\\packages\\yarp.reverseproxy\\2.3.0\\yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
